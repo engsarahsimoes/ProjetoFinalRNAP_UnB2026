@@ -1,5 +1,4 @@
-# ProjetoFinalRNAP_UnB2026
-Avaliação da generalização espacial da arquitetura SEqSI no reconhecimento de sinais de trânsito utilizando o GTSRB.
+
 # Projeto Final RNAP — UnB 2026
 
 ## Avaliação da Generalização Espacial da Arquitetura SEqSI no Reconhecimento de Sinais de Trânsito com Aumento de Dados por Escala
